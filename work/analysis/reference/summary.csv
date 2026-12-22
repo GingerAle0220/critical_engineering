@@ -1,0 +1,7 @@
+track,duration_s,beats,bpm_librosa_tempo,bpm_robust,bpm_median_interval,excluded_percent
+Pattern1,48.0,95,120.19,120.00,120.19,0.0
+Pattern2,48.0,95,120.19,120.00,120.19,0.0
+Pattern3,48.0,95,120.19,120.00,120.19,0.0
+StratoS,32.1,44,96.60,96.57,96.60,9.3
+northside-drive,69.9,128,109.96,110.00,109.96,7.9
+techno-trance,30.0,48,127.60,128.04,128.40,4.3
